@@ -9,3 +9,4 @@ There will be many events to process, thus many event processors. This is where 
 | ------ | ------ | ------ |
 | EPRC_Dialogue | (link) | This processor will receive any dialogue events that are to be run and parse through them. This includes interacting with the UI to show text and the characters that are speaking. |
 | EPRC_Decision | (link) | This processor will receive any decision event that needs to be made by the player during the game. This should only include allowing the player to select a decision and then passing them straight off to another event. |
+| EPRC_Combat | (link) | This processor will receive any combat events that the player will be placed in. This should include the name of the area the battle will take place in and a list of enemies that will be fought. |
